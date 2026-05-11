@@ -2,14 +2,78 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        System.out.println("№1");
+        for (int i = 1; i <= 10; i=i+1) {
+            System.out.println(i);
         }
+        System.out.println();
+
+        System.out.println("№2");
+        for (int i = 10; i >= 1; i=i-1) {
+            System.out.println(i);
+        }
+        { System.out.println();}
+
+        System.out.println("№3");
+        for (int i = 0; i <= 17; i=i+2) {
+            System.out.println(i);
+        }
+        { System.out.println();}
+
+        System.out.println("№4");
+        for (int i = 10; i >= -10; i=i-1) {
+            System.out.println(i);
+        }
+        { System.out.println();}
+
+        System.out.println("№5");
+        for (int i = 1904; i <= 2096; i=i+4) {
+            System.out.println(i + "Год являеся високосным");
+        }
+        { System.out.println();}
+
+        System.out.println("№6");
+        for (int i = 7; i <= 98; i=i+7) {
+            System.out.println(i );
+        }
+        { System.out.println();}
+
+        System.out.println("№7");
+        for (int i = 1; i <= 512; i=i*2) {
+            System.out.println(i );
+        }
+        { System.out.println();}
+
+        System.out.println("№8");
+        int deposit = 29000;
+        int sum = 0;
+        for (int month = 1; month <= 12; month++){
+        sum = sum + deposit;
+            System.out.println("Месяц "+ month +" сумма накоплений равна "+ sum +" рублей");
+        }
+        { System.out.println();}
+
+        System.out.println("№9");
+        sum=0;
+        for (int month = 1; month <= 12; month++){
+            sum = sum +sum/100;
+            sum=sum+deposit;
+            System.out.println("Месяц "+ month +" сумма накоплений равна "+ sum +" рублей");
+        }
+        { System.out.println();}
+
+        System.out.println("№10");
+        int table = 2;
+        for (int num = 1; num <=10; num=num+1){
+            int n = num*2;
+            System.out.println(table+" * " + num+" = "+n);
+        }
+
+
+
+
+
+
     }
 }
